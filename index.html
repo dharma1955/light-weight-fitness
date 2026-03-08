@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Weight Fitness</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <h1 class="loading-logo">Light Weight Fitness</h1>
+            <p class="loading-headline">You Know Your Goal. Let's Find the Path.</p>
+            <div class="loading-animation">
+                <i class="fas fa-dumbbell loading-dumbbell" aria-hidden="true"></i>
+                <!-- small static gym-related icons in a horizontal line -->
+                <div class="loading-inline" aria-hidden="true">
+                    <i class="fas fa-weight-hanging"></i>
+                    <i class="fas fa-running"></i>
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="sidebar" class="sidebar">
+        <div class="sidebar-content">
+            <div class="sidebar-logo">LWF</div>
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="#hero" class="nav-link" data-section="hero">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-caption">Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#branches" class="nav-link" data-section="branches">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span class="nav-caption">Branches</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#calculators" class="nav-link" data-section="calculators">
+                        <i class="fas fa-calculator"></i>
+                        <span class="nav-caption">Calculators</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#plans" class="nav-link" data-section="plans">
+                        <i class="fas fa-tags"></i>
+                        <span class="nav-caption">Plans</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#goals" class="nav-link" data-section="goals">
+                        <i class="fas fa-bullseye"></i>
+                        <span class="nav-caption">Goals</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#transformations" class="nav-link" data-section="transformations">
+                        <i class="fas fa-trophy"></i>
+                        <span class="nav-caption">Transformations</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#diet-plans" class="nav-link" data-section="diet-plans">
+                        <i class="fas fa-utensils"></i>
+                        <span class="nav-caption">Diet Plans</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <i class="fas fa-envelope"></i>
+                        <span class="nav-caption">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-light">Light</span>
+                <span class="title-weight">Weight Fitness</span>
+            </h1>
+            <p class="hero-tagline">Transform Your Body, Transform Your Life</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg me-3" onclick="scrollToSection('plans')">Join Now</button>
+                <button class="btn btn-outline-light btn-lg" onclick="scrollToSection('calculators')">Calculate BMI</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section id="branches" class="section branches-section">
+        <div class="container">
+            <h2 class="section-title">Our Branches</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="glass-card branch-card">
+                        <div class="card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Veerapuram Branch</h3>
+                        <p>Flat no-391, 1st Floor<br>
+                        Veerapuram Main Road, Vellanore, Bharathi Nagar<br>
+                        Opposite City Union Bank<br>
+                        Tamil Nadu 600055</p>
+                        <a href="https://maps.google.com/?q=Flat no-391, 1st Floor, Veerapuram Main Road, Vellanore, Bharathi Nagar, Tamil Nadu 600055" target="_blank" class="btn btn-outline-primary">View on Google Maps</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="glass-card branch-card">
+                        <div class="card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Alamathi Branch</h3>
+                        <p>Flat no.8, Golden Estate<br>
+                        Main St, Vetrivel Nagar, Alamathi<br>
+                        Chennai, Tamil Nadu 600062</p>
+                        <a href="https://maps.google.com/?q=Flat no.8, Golden Estate, Main St, Vetrivel Nagar, Alamathi, Chennai, Tamil Nadu 600062" target="_blank" class="btn btn-outline-primary">View on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculators Section -->
+    <section id="calculators" class="section calculators-section">
+        <div class="container">
+            <h2 class="section-title">BMI & Nutrition Calculator</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="glass-card calculator-card">
+                        <h3>BMI Calculator</h3>
+                        <form id="bmi-form">
+                            <div class="mb-3">
+                                <label for="height" class="form-label">Height (cm)</label>
+                                <input type="number" class="form-control" id="height" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="weight" class="form-label">Weight (kg)</label>
+                                <input type="number" class="form-control" id="weight" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="gender" class="form-label">Gender</label>
+                                <select class="form-select" id="gender" required>
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Calculate BMI</button>
+                        </form>
+                        <div id="bmi-result" class="result-display" style="display: none;">
+                            <h4>Your BMI: <span id="bmi-value"></span></h4>
+                            <p>Category: <span id="bmi-category"></span></p>
+                            <p id="bmi-recommendation"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="glass-card calculator-card">
+                        <h3>Nutrition Requirement Calculator</h3>
+                        <form id="nr-form">
+                            <div class="mb-3">
+                                <label for="age" class="form-label">Age</label>
+                                <input type="number" class="form-control" id="age" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="nr-weight" class="form-label">Weight (kg)</label>
+                                <input type="number" class="form-control" id="nr-weight" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="nr-height" class="form-label">Height (cm)</label>
+                                <input type="number" class="form-control" id="nr-height" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="activity" class="form-label">Activity Level</label>
+                                <select class="form-select" id="activity" required>
+                                    <option value="">Select Activity Level</option>
+                                    <option value="sedentary">Sedentary (little or no exercise)</option>
+                                    <option value="light">Lightly active (light exercise 1-3 days/week)</option>
+                                    <option value="moderate">Moderately active (moderate exercise 3-5 days/week)</option>
+                                    <option value="active">Very active (hard exercise 6-7 days/week)</option>
+                                    <option value="extra">Extra active (very hard exercise & physical job)</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Calculate Requirements</button>
+                        </form>
+                        <div id="nr-result" class="result-display" style="display: none;">
+                            <h4>Daily Calorie Requirement: <span id="calorie-value"></span> kcal</h4>
+                            <p id="nr-suggestion"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section id="plans" class="section plans-section">
+        <div class="container">
+            <h2 class="section-title">Membership Plans</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card plan-card">
+                        <h3>Monthly Plan</h3>
+                        <div class="plan-price">₹1000<span>/month</span></div>
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')">Join Now</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card plan-card">
+                        <h3>3 Months Plan</h3>
+                        <div class="plan-price">₹2500<span>/3 months</span></div>
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')">Join Now</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card plan-card">
+                        <h3>Yearly Plan</h3>
+                        <div class="plan-price">₹8000<span>/year</span></div>
+                        <button class="btn btn-primary" onclick="scrollToSection('contact')">Join Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section id="goals" class="section goals-section">
+        <div class="container">
+            <h2 class="section-title">What's Your Goal?</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Body Building" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <h4>Body Building</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Weight Loss" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-weight"></i>
+                            </div>
+                            <h4>Weight Loss</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Strength Training" style="background-image: url('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-fist-raised"></i>
+                            </div>
+                            <h4>Strength Training</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Cardio" style="background-image: url('https://images.unsplash.com/photo-1554284126-aa88f22dba6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h4>Cardio</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Weight Gain" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-plus-circle"></i>
+                            </div>
+                            <h4>Weight Gain</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card goal-card" data-goal="Body Recomposition" style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+                        <div class="goal-overlay"></div>
+                        <div class="goal-content">
+                            <div class="goal-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>Body Recomposition</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformations Section -->
+    <section id="transformations" class="section transformations-section">
+        <div class="container">
+            <h2 class="section-title">Transformation Success</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card transformation-card" data-category="Weight Gain" data-video-ids="dQw4w9WgXcQ,2Vv-BfVoq4g,3JZ_D3ELwOQ">
+                        <div class="transformation-preview">
+                            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Weight Gain" />
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h4>Weight Gain</h4>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card transformation-card" data-category="Weight Loss" data-video-ids="eVTXPUF4Oz4,5qap5aO4i9A,kXYiU_JCYtU">
+                        <div class="transformation-preview">
+                            <img src="https://img.youtube.com/vi/eVTXPUF4Oz4/hqdefault.jpg" alt="Weight Loss" />
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h4>Weight Loss</h4>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="glass-card transformation-card" data-category="Body Building" data-video-ids="kXYiU_JCYtU,60ItHLz5WEA,04854XqcfCY">
+                        <div class="transformation-preview">
+                            <img src="https://img.youtube.com/vi/kXYiU_JCYtU/hqdefault.jpg" alt="Body Building" />
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <h4>Body Building</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Modal -->
+    <div id="transformation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-gallery" class="modal-gallery">
+                <!-- Gallery content will be populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Diet Plans Section -->
+    <section id="diet-plans" class="section diet-plans-section">
+        <div class="container">
+            <h2 class="section-title">Free Diet Plans</h2>
+            <div class="accordion" id="dietAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#weightLoss" aria-expanded="true" aria-controls="weightLoss">
+                            Weight Loss Diet Plan
+                        </button>
+                    </h2>
+                    <div id="weightLoss" class="accordion-collapse collapse show" data-bs-parent="#dietAccordion">
+                        <div class="accordion-body">
+                            <h5>Breakfast</h5>
+                            <p>Oatmeal with berries and a scoop of protein powder</p>
+                            <h5>Lunch</h5>
+                            <p>Grilled chicken salad with mixed greens, tomatoes, and olive oil dressing</p>
+                            <h5>Dinner</h5>
+                            <p>Baked salmon with quinoa and steamed broccoli</p>
+                            <h5>Snacks</h5>
+                            <p>Greek yogurt with almonds, apple with peanut butter</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#weightGain" aria-expanded="false" aria-controls="weightGain">
+                            Weight Gain Diet Plan
+                        </button>
+                    </h2>
+                    <div id="weightGain" class="accordion-collapse collapse" data-bs-parent="#dietAccordion">
+                        <div class="accordion-body">
+                            <h5>Breakfast</h5>
+                            <p>Whole grain toast with avocado, eggs, and cheese</p>
+                            <h5>Lunch</h5>
+                            <p>Chicken breast with rice, beans, and vegetables</p>
+                            <h5>Dinner</h5>
+                            <p>Beef stir-fry with noodles and mixed vegetables</p>
+                            <h5>Snacks</h5>
+                            <p>Protein shake, nuts, cheese sticks, and fruits</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bodyBuilding" aria-expanded="false" aria-controls="bodyBuilding">
+                            Body Building Diet Plan
+                        </button>
+                    </h2>
+                    <div id="bodyBuilding" class="accordion-collapse collapse" data-bs-parent="#dietAccordion">
+                        <div class="accordion-body">
+                            <h5>Breakfast</h5>
+                            <p>Egg whites, whole grain toast, and fruit smoothie</p>
+                            <h5>Lunch</h5>
+                            <p>Turkey breast with sweet potatoes and green vegetables</p>
+                            <h5>Dinner</h5>
+                            <p>Grilled fish with brown rice and asparagus</p>
+                            <h5>Snacks</h5>
+                            <p>Protein bars, cottage cheese, and mixed nuts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="glass-card contact-form-card">
+                        <form id="contact-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="contact-age" class="form-label">Age</label>
+                                    <input type="number" class="form-control" id="contact-age" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="contact-gender" class="form-label">Gender</label>
+                                    <select class="form-select" id="contact-gender" required>
+                                        <option value="">Select Gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="goal" class="form-label">Goal</label>
+                                <input type="text" class="form-control" id="goal" placeholder="Enter your goal or click a goal card" />
+                            </div>
+                            <div class="mb-3">
+                                <label for="branch" class="form-label">Preferred Branch</label>
+                                <select class="form-select" id="branch" required>
+                                    <option value="">Select Branch</option>
+                                    <option value="Veerapuram">Veerapuram Branch</option>
+                                    <option value="Alamathi">Alamathi Branch</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="3"></textarea>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <button type="button" class="btn btn-success" id="whatsapp-btn">Send via WhatsApp</button>
+                                <button type="button" class="btn btn-outline-primary" id="email-btn">Send via Email</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Happy Customers Section -->
+    <section id="customers" class="section customers-section">
+        <div class="container">
+            <h2 class="section-title">Happy Customers</h2>
+            <div id="customers-carousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="customer-card">
+                            <div class="customer-images">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Before" class="customer-img">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="After" class="customer-img">
+                            </div>
+                            <div class="customer-review">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Amazing transformation! Lost 20kg in 6 months. Highly recommend!"</p>
+                                <cite>- John Doe</cite>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="customer-card">
+                            <div class="customer-images">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Before" class="customer-img">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="After" class="customer-img">
+                            </div>
+                            <div class="customer-review">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Gained 15kg of muscle. The trainers are fantastic!"</p>
+                                <cite>- Jane Smith</cite>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="customer-card">
+                            <div class="customer-images">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Before" class="customer-img">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="After" class="customer-img">
+                            </div>
+                            <div class="customer-review">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Best gym experience ever. Great community and results!"</p>
+                                <cite>- Mike Johnson</cite>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#customers-carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#customers-carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <h3>Light Weight Fitness</h3>
+                <p>Transform Your Body, Transform Your Life</p>
+                <p>Leading gym in Chennai with professional trainers and modern equipment.</p>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="social-link">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a>
+                    <a href="https://wa.me/918666376318" target="_blank" class="social-link">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="mailto:raoldharma47@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="text-center">
+            <p>&copy; 2026 Light Weight Fitness. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
